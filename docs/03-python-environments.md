@@ -4,7 +4,9 @@ Each Python project should have its own environment. An environment is a separat
 
 ## Virtual environments
 
-The standard tool is `venv`. It lives in the Python standard library and creates an isolated folder with its own Python and packages.
+The standard tool is `venv`. It lives in the Python standard library. Run the `venv` module in your project folder to create an isolated folder, usually called `.venv`, with its own Python and packages. To turn the environment on, start the small activate script inside that folder. When the environment is on, `python` and `pip` point to the copy inside `.venv`.
+
+Do not commit the `.venv` folder to Git. Add it to `.gitignore`.
 
 ## Installing packages
 
