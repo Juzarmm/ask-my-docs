@@ -1,0 +1,58 @@
+{"question": "What is a commit?", "source": "01-git-basics.md"}
+{"question": "What is the staging area?", "source": "01-git-basics.md"}
+{"question": "How do you create a new branch in Git?", "source": "01-git-basics.md"}
+{"question": "What happens when two branches change the same lines in a merge?", "source": "01-git-basics.md"}
+{"question": "What does git push do?", "source": "01-git-basics.md"}
+{"question": "What is a pull request?", "source": "01-git-basics.md"}
+{"question": "When should you not rebase commits?", "source": "01-git-basics.md"}
+{"question": "What is a merge commit?", "source": "01-git-basics.md"}
+{"question": "Which HTTP method creates a new item?", "source": "02-http-basics.md"}
+{"question": "What does status code 401 mean?", "source": "02-http-basics.md"}
+{"question": "What does status code 404 mean?", "source": "02-http-basics.md"}
+{"question": "What is the difference between 401 and 403?", "source": "02-http-basics.md"}
+{"question": "What does the Cache-Control header do?", "source": "02-http-basics.md"}
+{"question": "What is an ETag?", "source": "02-http-basics.md"}
+{"question": "How does HTTPS protect traffic?", "source": "02-http-basics.md"}
+{"question": "Which HTTP methods are idempotent?", "source": "02-http-basics.md"}
+{"question": "What is a cookie used for?", "source": "02-http-basics.md"}
+{"question": "How do you create a virtual environment with venv?", "source": "03-python-environments.md"}
+{"question": "Why should you not commit the .venv folder?", "source": "03-python-environments.md"}
+{"question": "How do you pin package versions?", "source": "03-python-environments.md"}
+{"question": "Where should API keys be stored?", "source": "03-python-environments.md"}
+{"question": "What does pyproject.toml declare?", "source": "03-python-environments.md"}
+{"question": "Which Python version do you need for the match statement?", "source": "03-python-environments.md"}
+{"question": "What is PyPI?", "source": "03-python-environments.md"}
+{"question": "What is the difference between an image and a container?", "source": "04-docker-basics.md"}
+{"question": "Why should you copy requirements.txt before the source code in a Dockerfile?", "source": "04-docker-basics.md"}
+{"question": "What does the -p flag do in docker run?", "source": "04-docker-basics.md"}
+{"question": "What is a volume used for?", "source": "04-docker-basics.md"}
+{"question": "What is Docker Compose used for?", "source": "04-docker-basics.md"}
+{"question": "How do you keep a Docker image small?", "source": "04-docker-basics.md"}
+{"question": "What does the CMD instruction do in a Dockerfile?", "source": "04-docker-basics.md"}
+{"question": "Why do Docker rebuilds stay fast?", "source": "04-docker-basics.md"}
+{"question": "What is a primary key?", "source": "05-sql-basics.md"}
+{"question": "What is the difference between an inner join and a left join?", "source": "05-sql-basics.md"}
+{"question": "Why can an index slow down INSERT and DELETE?", "source": "05-sql-basics.md"}
+{"question": "What does the WHERE clause do?", "source": "05-sql-basics.md"}
+{"question": "What does ACID mean?", "source": "05-sql-basics.md"}
+{"question": "How do you undo changes inside a transaction?", "source": "05-sql-basics.md"}
+{"question": "Which columns should you index?", "source": "05-sql-basics.md"}
+{"question": "What is a foreign key?", "source": "05-sql-basics.md"}
+{"question": "Should API paths use nouns or verbs?", "source": "06-rest-apis.md"}
+{"question": "What status code should you return for invalid input?", "source": "06-rest-apis.md"}
+{"question": "Why should list endpoints be paginated?", "source": "06-rest-apis.md"}
+{"question": "What is cursor pagination?", "source": "06-rest-apis.md"}
+{"question": "How should a client send an access token in a REST API?", "source": "06-rest-apis.md"}
+{"question": "What status code means the client hit the rate limit?", "source": "06-rest-apis.md"}
+{"question": "What is supervised learning?", "source": "07-machine-learning-basics.md"}
+{"question": "What is the test set used for?", "source": "07-machine-learning-basics.md"}
+{"question": "What is overfitting?", "source": "07-machine-learning-basics.md"}
+{"question": "Why is accuracy misleading when classes are unbalanced?", "source": "07-machine-learning-basics.md"}
+{"question": "What is the F1 score?", "source": "07-machine-learning-basics.md"}
+{"question": "What is an embedding?", "source": "07-machine-learning-basics.md"}
+{"question": "What is the difference between precision and recall?", "source": "07-machine-learning-basics.md"}
+{"question": "What is a unit test?", "source": "08-software-testing.md"}
+{"question": "What are the three parts of a good test?", "source": "08-software-testing.md"}
+{"question": "What is a mock?", "source": "08-software-testing.md"}
+{"question": "What does continuous integration do?", "source": "08-software-testing.md"}
+{"question": "What is test-driven development?", "source": "08-software-testing.md"}
