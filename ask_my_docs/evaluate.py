@@ -14,7 +14,7 @@ class EvalQuestion:
 
 
 def load_questions(path):
-    """Read a JSONL file with {\"question\": ..., \"source\": ...} lines."""
+    """Read a JSONL file with {"question": ..., "source": ...} lines."""
     questions = []
     for line_number, line in enumerate(Path(path).read_text(encoding="utf-8").splitlines(), start=1):
         line = line.strip()
@@ -46,6 +46,6 @@ def evaluate(questions, chunks, modes=MODES, top_k=3):
         report[mode] = {
             "count": total,
             "top1": top1 / total if total else 0.0,
-            "top3": top3 / total if total else 0.0,
+            "top3": top3 / total if top3 or total else 0.0,
         }
     return report
