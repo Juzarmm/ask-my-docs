@@ -1,0 +1,5 @@
+| Route | What it does |
+| --- | --- |
+| `GET /` | The demo page |
+| `GET /health` | `{"status": "ok"}` |
+| `POST /api/ask` | Body `{"question": "...", "mode": "hybrid"}`. Returns the answer, the sources, and the top results |
