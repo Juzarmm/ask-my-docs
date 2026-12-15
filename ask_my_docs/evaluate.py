@@ -46,6 +46,6 @@ def evaluate(questions, chunks, modes=MODES, top_k=3):
         report[mode] = {
             "count": total,
             "top1": top1 / total if total else 0.0,
-            "top3": top3 / total if top3 or total else 0.0,
+            "top3": top3 / total if total else 0.0,
         }
     return report
