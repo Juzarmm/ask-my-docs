@@ -1,0 +1,4 @@
+```bash
+export OPENAI_API_KEY="your-key-here"     # do not commit this
+python -m ask_my_docs ask "What is a commit?" --llm
+```
