@@ -1,6 +1,10 @@
 # Python Environments and Packages
 
-Each Python project should have its own environment.
+Each Python project should have its own environment. An environment is a separate folder with a specific Python version and its own set of installed packages. This keeps one project from breaking another when their package versions differ.
+
+## Virtual environments
+
+The standard tool is `venv`. It lives in the Python standard library and creates an isolated folder with its own Python and packages.
 
 ## Installing packages
 
