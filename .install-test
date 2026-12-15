@@ -1,0 +1,6 @@
+```bash
+git clone https://github.com/Juzarmm/ask-my-docs.git
+cd ask-my-docs
+python -m pip install -r requirements-dev.txt
+python -m pytest
+```
