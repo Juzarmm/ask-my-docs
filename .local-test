@@ -1,3 +1,0 @@
-```bash
-python -m ask_my_docs.web --docs docs --host 127.0.0.1 --port 8000
-```
