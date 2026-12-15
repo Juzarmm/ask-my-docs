@@ -1,0 +1,9 @@
+[project]
+name = "ask-my-docs"
+version = "0.1.0"
+description = "Ask questions about your own documents. Answers show sources, and search quality is measured with an eval set."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
